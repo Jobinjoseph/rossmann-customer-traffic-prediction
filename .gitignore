@@ -13,12 +13,7 @@ __pycache__/
 .DS_Store
 
 # Data files
-data/raw/*
-data/processed/*
-
-# Keep empty data folders in Git
-!data/raw/.gitkeep
-!data/processed/.gitkeep
+data/*
 
 # Local secrets
 .env
